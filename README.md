@@ -54,3 +54,4 @@ Successfully established physical media connections across the entire topology u
 ---
 
 ## 🎥 Video Demonstration
+https://github.com/Nuha56/cisco-packet-tracer-physical-layer/blob/main/Lab-demo.mp4
